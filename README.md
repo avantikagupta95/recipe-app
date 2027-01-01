@@ -23,7 +23,7 @@ This is also a learning project: the goal is to learn how to build an app and an
 | --- | --- | --- |
 | Code | This GitHub repo | Free |
 | Coding assistant | GitHub Copilot (free plan, to start) | Free |
-| Hosting | Cloudflare Pages (with Functions) | Free |
+| Hosting | Cloudflare Workers (with Functions) | Free |
 | Database and login | Supabase | Free |
 | AI features | Gemini API, Flash-Lite model, paid tier | A few euros |
 | Nutrition data | Ciqual (France) plus USDA FoodData Central | Free |
@@ -32,7 +32,7 @@ Estimated total for three months of building: about €75–80, mostly from an o
 
 ## Build order
 
-1. **Hello world:** one HTML page deployed to Cloudflare Pages and added to the phone's home screen
+1. **Hello world:** one HTML page deployed to Cloudflare Workers and added to the phone's home screen
 2. Save a recipe by hand to Supabase
 3. Import recipes from blog links
 4. Tags, search and browsing
@@ -71,9 +71,10 @@ _To be filled in as the project grows. Example:_
 recipe-app/
 ├── README.md
 ├── PROGRESS.md
-├── src/        # app code
-├── public/     # static files, icons
-└── .env        # local only, never committed
+├── src/                  # app code
+├── public/               # static files, icons
+└── .env                  # local only, never committed
+└── wrangler.jsonc        # for cloudflare
 ```
 
 ## Test recipes

@@ -4,14 +4,13 @@ Running log of the project: what was done, what broke, and what was learned. Add
 
 ## Status
 
-- **Current milestone:** 1. Hello world on Cloudflare Pages
-- **Next up:** Deploy the page and add it to the phone home screen
+- **Current milestone:** 2. Save a recipe by hand (Supabase)
 - **Coding tools:** GitHub Copilot (free plan)
 - **Spend so far:** €0
 
 ## Milestones
 
-- [ ] 1. Hello world deployed and on phone home screen
+- [x] 1. Hello world deployed and on phone home screen
 - [ ] 2. Save a recipe by hand (Supabase)
 - [ ] 3. Import from blog links
 - [ ] 4. Tags and search
@@ -51,6 +50,11 @@ Record choices and the reason behind them, so future-you knows why.
 - **Done:** project files (README, PROGRESS) added to the repo
 - **Stuck on:** nothing yet
 - **Learned:** _add a line here_
+
+### 2027-01-01
+- **Done:** hello world live on Cloudflare Workers
+- **Stuck on:** VS Code was using the wrong GitHub account; Cloudflare used the Workers flow, not Pages
+- **Learned:** how to deploy on Cloudflare; commit + sync triggers a new deploy
 
 ## Session start checklist
 

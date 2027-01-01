@@ -4,14 +4,14 @@ Running log of the project: what was done, what broke, and what was learned. Add
 
 ## Status
 
-- **Current milestone:** 2. Save a recipe by hand (Supabase)
+- **Current milestone:** 3. Import from blog links
 - **Coding tools:** GitHub Copilot (free plan)
 - **Spend so far:** €0
 
 ## Milestones
 
 - [x] 1. Hello world deployed and on phone home screen
-- [ ] 2. Save a recipe by hand (Supabase)
+- [x] 2. Save a recipe by hand (Supabase)
 - [ ] 3. Import from blog links
 - [ ] 4. Tags and search
 - [ ] 5. Grocery list and US/metric toggle
@@ -55,6 +55,9 @@ Record choices and the reason behind them, so future-you knows why.
 - **Done:** hello world live on Cloudflare Workers
 - **Stuck on:** VS Code was using the wrong GitHub account; Cloudflare used the Workers flow, not Pages
 - **Learned:** how to deploy on Cloudflare; commit + sync triggers a new deploy
+
+- **Done:** recipes table created, first recipe saved from a local form
+- **Learned:** how to create a DB on Supabase, link to an HTML page 
 
 ## Session start checklist
 

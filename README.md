@@ -1,4 +1,3 @@
-# recipe-app
 # Recipe app
 
 A personal web app that builds a recipe catalogue from links (blogs, YouTube, Instagram captions/screenshots). Use it to browse recipes, decide what to cook, and generate grocery lists.
@@ -40,6 +39,7 @@ Estimated total for three months of building: about €75–80, mostly from an o
 6. YouTube and Instagram import
 7. Protein and fibre tracking (calculated from Ciqual data, not guessed by AI)
 8. Cooking mode, time estimates and substitutions
+9. Add login
 
 Each step has a GitHub Issue. Close it when it works on your phone.
 
@@ -59,7 +59,7 @@ Never commit API keys or passwords. Keys go in a `.env` file, which is listed in
 
 ```
 GEMINI_API_KEY=...
-SUPABASE_URL=...
+SUPABASE_URL=https://zpdcbhashdhxevcwfwlw.supabase.co
 SUPABASE_ANON_KEY=...
 ```
 
@@ -73,6 +73,7 @@ recipe-app/
 ├── PROGRESS.md
 ├── src/                  # app code
 ├── public/               # static files, icons
+├── local/                # locally published pages for learning, never committed
 └── .env                  # local only, never committed
 └── wrangler.jsonc        # for cloudflare
 ```
